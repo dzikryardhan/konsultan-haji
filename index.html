@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konsultan Haji Khusus Dzikry</title>
+<meta name="description" content="Konsultasi gratis haji khusus dan umroh bersama Dzikry, konsultan di Almira Travel. Pahami antrean, biaya, dan prosesnya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: navy hero with gold geometric pattern, then airy light sections; one clear gold CTA repeated; sticky CTA on mobile. */
+:root{
+  --navy:#0A2540;
+  --navy-2:#12365C;
+  --gold:#C99A2E;
+  --gold-soft:#F4E7C3;
+  --paper:#F7F5EF;
+  --ink:#16222F;
+  --muted:#5A6676;
+  --line:#E2DED2;
+  --white:#FFFFFF;
+  --good:#1F7A55;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance;color:var(--navy)}
+h2{font-size:clamp(1.7rem,4.5vw,2.5rem)}
+h3{font-size:1.2rem}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9A6F0A;margin-bottom:12px}
+.lead{color:var(--muted);max-width:62ch;margin-top:14px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:#241800;box-shadow:0 8px 24px rgba(201,154,46,.35)}
+.btn-gold:hover{transform:translateY(-2px);background:#D8A93A}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(10,37,64,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--gold);color:#241800;display:grid;place-items:center;font-family:var(--display);font-size:1.15rem;flex:none}
+.brand small{display:block;font-weight:500;font-size:.7rem;color:#B9C7D8;line-height:1.1}
+.brand span{line-height:1.15}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:26px}
+.nav ul a{color:#D5DFEA;text-decoration:none;font-size:.92rem;font-weight:500}
+.nav ul a:hover{color:#fff}
+.nav .btn{padding:10px 18px;font-size:.9rem}
+@media(min-width:900px){.nav ul{display:flex}}
+
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:64px 0 72px}
+.hero::before{content:"";position:absolute;inset:0;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 4l9 21 22-9-9 22 21 9-21 9 9 22-22-9-9 21-9-21-22 9 9-22-21-9 21-9-9-22 22 9z' fill='none' stroke='%23C99A2E' stroke-width='1.2'/%3E%3C/svg%3E");background-size:80px 80px}
+.hero .wrap{position:relative;display:grid;gap:40px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center}}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(201,154,46,.15);border:1px solid rgba(201,154,46,.5);color:var(--gold-soft);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600}
+.hero h1{color:#fff;font-size:clamp(2.1rem,6vw,3.5rem);margin:18px 0}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.sub{color:#C6D3E2;font-size:1.1rem;max-width:54ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.who{margin-top:28px;display:flex;align-items:center;gap:12px;color:#B9C7D8;font-size:.9rem}
+.who b{color:#fff}
+.stat-card{background:#fff;color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.stat-card .asof{font-size:.78rem;color:var(--muted);font-weight:600}
+.stat-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.stat-row:last-of-type{border-bottom:0}
+.stat-row span{color:var(--muted);font-size:.92rem}
+.stat-row strong{font-family:var(--display);font-size:1.6rem;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stat-row strong.gold{color:#9A6F0A}
+.stat-card .note{font-size:.78rem;color:var(--muted);margin-top:8px}
+
+.strip{background:var(--gold-soft);border-bottom:1px solid #E8D7A6;padding:16px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-size:.9rem;font-weight:600;color:#5A430A}
+.strip span::before{content:"✓";margin-right:8px;color:var(--good);font-weight:800}
+
+.grid{display:grid;gap:18px;margin-top:36px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:1.25rem;margin-bottom:16px}
+.card p{color:var(--muted);margin-top:8px;font-size:.96rem}
+
+.tbl{overflow-x:auto;margin-top:32px;border:1px solid var(--line);border-radius:18px;background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-variant-numeric:tabular-nums}
+th,td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+th{background:var(--navy);color:#fff;font-weight:600;font-size:.85rem}
+tr:last-child td{border-bottom:0}
+td.hl{background:#FBF4DE;font-weight:700;color:#5A430A}
+th.hl{background:var(--gold);color:#241800}
+.small{font-size:.82rem;color:var(--muted);margin-top:12px}
+
+.band{background:var(--navy);color:#fff}
+.band h2{color:#fff}
+.band .lead{color:#B9C7D8}
+.band .eyebrow{color:var(--gold)}
+.band .tbl{background:var(--navy-2);border-color:rgba(255,255,255,.12)}
+.band td{color:#fff;border-color:rgba(255,255,255,.1)}
+.band td.r{color:#C6D3E2}
+
+.pkg{display:flex;flex-direction:column}
+.pkg.featured{border:2px solid var(--gold);position:relative}
+.pkg .badge{position:absolute;top:-13px;left:22px;background:var(--gold);color:#241800;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.price{font-family:var(--display);font-size:2.1rem;color:var(--navy);margin:14px 0 2px;font-weight:700}
+.price small{font-family:var(--body);font-size:.82rem;color:var(--muted);font-weight:500}
+.pkg ul{list-style:none;padding:0;margin:16px 0 24px;display:grid;gap:10px;font-size:.95rem}
+.pkg li::before{content:"✓";color:var(--good);font-weight:800;margin-right:10px}
+.pkg .btn{margin-top:auto}
+
+.steps{counter-reset:s;display:grid;gap:16px;margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step::before{content:counter(s);font-family:var(--display);font-size:2.4rem;color:var(--gold);line-height:1;display:block;margin-bottom:10px;font-weight:700}
+.step p{color:var(--muted);font-size:.94rem;margin-top:6px}
+
+.legal{display:grid;gap:28px}
+@media(min-width:860px){.legal{grid-template-columns:1fr 1fr;align-items:start}}
+.checklist{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.checklist li{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.95rem}
+.checklist li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--good);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.lic{background:var(--navy);color:#fff;border-radius:20px;padding:28px}
+.lic h3{color:#fff}
+.lic dl{margin:18px 0 0;display:grid;gap:14px}
+.lic dt{font-size:.78rem;color:#B9C7D8;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.lic dd{margin:2px 0 0;font-family:var(--display);font-size:1.25rem;color:var(--gold-soft)}
+
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-top:12px}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:#9A6F0A;font-weight:700;flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding:0 0 18px;font-size:.96rem}
+.faq{max-width:780px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:500}
+
+.final{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;text-align:center;border-radius:28px;padding:56px 24px}
+.final h2{color:#fff;max-width:20ch;margin:0 auto}
+.final p{color:#C6D3E2;margin:14px auto 28px;max-width:52ch}
+.final p.verse{font-family:var(--display);font-size:1.05rem;color:var(--gold-soft);margin:26px auto 0}
+
+footer{background:#071A2E;color:#9FB0C3;padding:44px 0 110px;font-size:.88rem}
+footer .cols{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+footer h4{color:#fff;margin:0 0 10px;font-size:.95rem}
+footer a{color:#D5DFEA}
+footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:30px;padding-top:22px;font-size:.8rem;line-height:1.7}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;justify-content:space-between}
+.sticky p{font-size:.82rem;font-weight:600;line-height:1.3;color:var(--navy)}
+.sticky .btn{padding:12px 20px;font-size:.92rem;white-space:nowrap}
+@media(min-width:900px){.sticky{display:none}footer{padding-bottom:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#atas" aria-label="Konsultan Haji Khusus Dzikry">
+      <div class="brand-mark" aria-hidden="true">D</div>
+      <span>Dzikry<small>Konsultan Almira Travel</small></span>
+    </a>
+    <ul>
+      <li><a href="#kenapa">Haji Khusus</a></li>
+      <li><a href="#paket">Paket</a></li>
+      <li><a href="#alur">Alur Daftar</a></li>
+      <li><a href="#legalitas">Legalitas</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Konsultasi Gratis</a>
+  </div>
+</header>
+
+<main id="atas">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Haji Khusus Resmi · PIHK No. 767 Tahun 2023</span>
+      <h1>Ingin berhaji lebih cepat? <em>Mulai rencanakan haji khusus</em> dari sekarang.</h1>
+      <p class="sub">Pahami antrean, biaya, dan prosesnya bersama konsultan yang mendampingi dari awal. Ngobrol dulu, gratis dan tanpa komitmen.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Cek Estimasi &amp; Amankan Porsi</a>
+        <a class="btn btn-ghost" href="#paket">Lihat Paket</a>
+      </div>
+      <div class="who"><div class="brand-mark" aria-hidden="true">D</div><span><b>Dzikry Ardhan Afdhaluddin</b><br>Konsultan Haji &amp; Umroh, Almira Travel</span></div>
+    </div>
+    <aside class="stat-card" aria-label="Data antrean haji">
+      <p class="asof">Data per 17 November 2026</p>
+      <div class="stat-row"><span>Antrean Haji Reguler</span><strong>±29 tahun</strong></div>
+      <div class="stat-row"><span>Pendaftar Haji Khusus</span><strong>190.536</strong></div>
+      <div class="stat-row"><span>Estimasi berangkat Haji Khusus</span><strong class="gold">2038</strong></div>
+      <p class="note">Estimasi bergantung pada nomor porsi, kuota, dan kebijakan Kementerian Haji &amp; Umroh. Bukan jaminan tanggal keberangkatan.</p>
+    </aside>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <span>PIHK No. 767 Tahun 2023</span>
+    <span>PPIU No. U.42 Tahun 2023</span>
+    <span>Kantor di 14 kota</span>
+    <span>Cicilan syariah tersedia</span>
+  </div>
+</div>
+
+<section id="kenapa">
+  <div class="wrap">
+    <span class="eyebrow">Kenapa Haji Khusus</span>
+    <h2>Lebih cepat mendapat kepastian berangkat.</h2>
+    <p class="lead">Banyak orang baru mendaftar ketika usia sudah lanjut, lalu khawatir soal fisik dan biaya. Haji khusus memberi waktu tunggu yang jauh lebih pendek, sehingga Anda dan keluarga bisa berangkat di usia yang lebih ideal.</p>
+
+    <div class="grid g3">
+      <div class="card"><div class="ico" aria-hidden="true">⏳</div><h3>Usia berangkat lebih ideal</h3><p>Berangkat saat fisik masih prima membuat ibadah lebih tenang dan khusyuk.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">💼</div><h3>Biaya lebih terjaga</h3><p>Mengamankan porsi lebih awal membantu Anda merencanakan biaya dengan lebih pasti.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🕌</div><h3>Layanan lebih nyaman</h3><p>Pendampingan intensif, akomodasi lebih dekat ke Masjidil Haram, dan pembinaan manasik.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>Rencana keluarga lebih pasti</h3><p>Berangkat berdua dengan pasangan atau bersama orang tua dengan jadwal yang bisa diperkirakan.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🤝</div><h3>Opsi cicilan syariah</h3><p>Dana belum penuh? Tanyakan skema cicilan syariah, lengkap dengan simulasi tertulis.</p></div>
+    </div>
+
+    <h2 style="margin-top:64px;font-size:clamp(1.4rem,3.5vw,1.9rem)">Reguler, Khusus, dan Non-Kuota</h2>
+    <div class="tbl">
+      <table>
+        <thead><tr><th></th><th>Haji Reguler</th><th class="hl">Haji Khusus</th><th>“Non-Kuota”</th></tr></thead>
+        <tbody>
+          <tr><td><b>Waktu tunggu</b></td><td>±27 tahun</td><td class="hl">Estimasi 2038</td><td>Tidak tentu</td></tr>
+          <tr><td><b>Legalitas</b></td><td>Resmi pemerintah</td><td class="hl">Resmi melalui PIHK</td><td>Tidak aman dan tidak pasti</td></tr>
+          <tr><td><b>Pembiayaan</b></td><td>Setoran reguler</td><td class="hl">Tunai atau cicilan syariah</td><td>Biaya lebih tinggi</td></tr>
+          <tr><td><b>Cocok untuk</b></td><td>Siap menunggu lama</td><td class="hl">Usia 35–65 yang ingin lebih cepat</td><td>Berani menanggung risiko tinggi</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="simulasi">
+  <div class="wrap">
+    <span class="eyebrow">Simulasi Antrean</span>
+    <h2>Pada usia berapa Anda berangkat?</h2>
+    <p class="lead">Perkiraan usia saat berangkat jika mendaftar hari ini, dengan asumsi antrean reguler ±27 tahun dan estimasi haji khusus 2038.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Usia sekarang</th><th>Jika Haji Reguler</th><th class="hl">Jika Haji Khusus</th></tr></thead>
+        <tbody>
+          <tr><td>40 tahun</td><td class="r">±70 tahun</td><td class="hl">±50 tahun</td></tr>
+          <tr><td>45 tahun</td><td class="r">±75 tahun</td><td class="hl">±55 tahun</td></tr>
+          <tr><td>50 tahun</td><td class="r">±80 tahun</td><td class="hl">±60 tahun</td></tr>
+          <tr><td>55 tahun</td><td class="r">±85 tahun</td><td class="hl">±65 tahun</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="color:#9FB0C3">Simulasi ini gambaran umum dan tidak menjamin tanggal keberangkatan. Minta perhitungan sesuai situasi Anda saat konsultasi.</p>
+    <div style="margin-top:26px"><a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Hitung Estimasi Saya</a></div>
+  </div>
+</section>
+
+<section id="paket">
+  <div class="wrap">
+    <span class="eyebrow">Paket Haji Khusus</span>
+    <h2>Pilih sesuai kebutuhan dan kenyamanan.</h2>
+    <p class="lead">Harga mulai dari dan dapat berubah sewaktu-waktu. Konfirmasi harga dan fasilitas terbaru saat konsultasi.</p>
+    <div class="grid g3">
+      <article class="card pkg">
+        <h3>Haji Plus Premium</h3>
+        <div class="price">11.950 <small>USD mulai dari</small></div>
+        <p>Untuk pendaftar pertama yang ingin mengamankan porsi dengan terencana.</p>
+        <ul><li>Opsi cicilan</li><li>Manasik dan pembinaan</li></ul>
+        <a class="btn btn-navy" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Tanya Paket Ini</a>
+      </article>
+      <article class="card pkg featured">
+        <span class="badge">Pilihan pasangan &amp; keluarga</span>
+        <h3>Haji Plus VIP</h3>
+        <div class="price">15.500 <small>USD mulai dari</small></div>
+        <p>Untuk pasangan atau keluarga, terutama usia 50 tahun ke atas.</p>
+        <ul><li>Pendampingan intensif</li><li>Maktab VIP/A saat Arafah dan Mina</li><li>Opsi cicilan</li></ul>
+        <a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Tanya Paket Ini</a>
+      </article>
+      <article class="card pkg">
+        <h3>Haji Plus Platinum</h3>
+        <div class="price">21.950 <small>USD mulai dari</small></div>
+        <p>Untuk yang mengutamakan kenyamanan dan layanan paling eksklusif.</p>
+        <ul><li>Layanan paling eksklusif</li><li>Jarak terdekat ke Masjidil Haram</li></ul>
+        <a class="btn btn-navy" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Tanya Paket Ini</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="grid g2" style="margin-top:0">
+      <div class="card">
+        <div class="ico" aria-hidden="true">📄</div>
+        <h3>Cicilan syariah, tanpa kejutan</h3>
+        <p>Sebelum berkomitmen, mintalah simulasi tertulis yang memuat akad, biaya, tenor, dan konsekuensi jika pembayaran dibatalkan. Bisa dijalani berdua atau bersama keluarga.</p>
+      </div>
+      <div class="card">
+        <div class="ico" aria-hidden="true">🧑‍🧑‍🧒</div>
+        <h3>Untuk anak yang ingin memberangkatkan orang tua</h3>
+        <p>Bandingkan paket sesuai kondisi fisik orang tua, dan bahas sejak awal kebutuhan pendamping bagi jamaah lansia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="alur" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">Alur Daftar</span>
+    <h2>Enam langkah, didampingi dari awal.</h2>
+    <div class="steps">
+      <div class="step"><h3>Konsultasi</h3><p>Ceritakan kondisi, usia, dan rencana keluarga Anda.</p></div>
+      <div class="step"><h3>Cek estimasi</h3><p>Lihat perkiraan waktu tunggu sesuai program yang cocok.</p></div>
+      <div class="step"><h3>Simulasi biaya</h3><p>Terima rincian biaya tertulis, tunai maupun cicilan.</p></div>
+      <div class="step"><h3>Pilih program</h3><p>Tentukan paket sesuai kebutuhan dan kenyamanan.</p></div>
+      <div class="step"><h3>Amankan porsi</h3><p>Daftar dan dapatkan kepastian nomor porsi.</p></div>
+      <div class="step"><h3>Persiapan</h3><p>Ikuti manasik dan pembinaan hingga hari keberangkatan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="legalitas">
+  <div class="wrap legal">
+    <div>
+      <span class="eyebrow">Legalitas</span>
+      <h2>Cek dulu sebelum transfer.</h2>
+      <p class="lead">Pilih travel haji yang jelas izinnya. Sebelum membayar, pastikan Anda sudah memegang tiga hal ini.</p>
+      <ul class="checklist">
+        <li>Bukti legalitas PIHK/PPIU secara tertulis</li>
+        <li>Kepastian porsi atau nomor porsi</li>
+        <li>Simulasi biaya dan akad cicilan tertulis</li>
+      </ul>
+      <p class="small">Anda juga dapat memverifikasi izin langsung ke Kementerian Haji &amp; Umroh.</p>
+    </div>
+    <div class="lic">
+      <h3>Izin resmi Almira Travel</h3>
+      <dl>
+        <div><dt>PIHK (Haji Khusus)</dt><dd>No. 767 Tahun 2023</dd></div>
+        <div><dt>PPIU (Umroh)</dt><dd>No. U.42 Tahun 2023</dd></div>
+        <div><dt>Penyelenggara</dt><dd>PT Almira Berkah Abadi</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-block:1px solid var(--line)" id="faq">
+  <div class="wrap faq">
+    <span class="eyebrow">FAQ</span>
+    <h2>Pertanyaan yang sering diajukan.</h2>
+    <details><summary>Apakah haji khusus benar-benar lebih cepat?</summary><p>Ya, waktu tunggu haji khusus jauh lebih pendek dibanding reguler. Per 17 November 2026, antrean reguler sekitar 29 tahun, sedangkan estimasi haji khusus 2038. Estimasi ini bergantung pada nomor porsi, kuota, dan kebijakan pemerintah.</p></details>
+    <details><summary>Apa arti “amankan porsi lebih awal”?</summary><p>Semakin awal mendaftar, semakin awal nomor porsi Anda. Karena kuota tahunan terbatas dan pendaftar terus bertambah, menunda berarti ikut menggeser estimasi keberangkatan.</p></details>
+    <details><summary>Bagaimana memastikan legalitas Almira Travel?</summary><p>Almira Travel terdaftar sebagai PIHK No. 767 Tahun 2023 dan PPIU No. U.42 Tahun 2023. Minta bukti legalitas tertulis dan verifikasi ke Kementerian Haji &amp; Umroh sebelum melakukan pembayaran.</p></details>
+    <details><summary>Bolehkah mendaftar jika dana belum penuh?</summary><p>Bisa dibicarakan. Tersedia opsi cicilan syariah. Mintalah simulasi tertulis yang menjelaskan akad, biaya, tenor, dan ketentuan pembatalan.</p></details>
+    <details><summary>Apakah usia 60–65 tahun masih cocok?</summary><p>Tergantung kondisi fisik, pilihan paket, dan kebutuhan pendamping. Konsultasikan situasi Anda agar rekomendasinya tepat.</p></details>
+    <details><summary>Apa yang perlu ditanyakan saat konsultasi?</summary><p>Tanyakan estimasi berangkat sesuai usia Anda, rincian biaya, skema cicilan, fasilitas tiap paket, serta bukti legalitas yang bisa diperiksa.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Jangkauan</span>
+    <h2>Kantor Almira Travel di 14 kota.</h2>
+    <div class="chips" aria-label="Daftar kota kantor">
+      <span>Jakarta</span><span>Bekasi</span><span>Depok</span><span>Tangerang</span><span>Serang</span><span>Bandung</span><span>Semarang</span><span>Jogjakarta</span><span>Surabaya</span><span>Medan</span><span>Riau</span><span>Aceh</span><span>Lombok</span><span>Makassar</span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2>Ngobrol dulu, gratis dan tanpa komitmen.</h2>
+      <p>Ceritakan situasi Anda. Saya bantu hitung estimasi, biaya, dan pilihan paket yang paling sesuai.</p>
+      <a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Konsultasi Sekarang</a>
+      <p class="verse">“Menemani, Mempersiapkan, Menuntaskan.”</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Dzikry Ardhan Afdhaluddin</h4>
+        <p>Konsultan Haji Khusus &amp; Umroh di Almira Travel.</p>
+        <p style="margin-top:10px"><a href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">s.id/KonsultasiHajiUmroh</a></p>
+      </div>
+      <div>
+        <h4>Kantor pusat Almira Travel</h4>
+        <p>ILP Building, Jl. Raya Pasar Minggu No.39A 8, Pancoran, Jakarta Selatan 12780</p>
+      </div>
+      <div>
+        <h4>Ikuti</h4>
+        <p><a href="https://www.instagram.com/konsultanhaji/" target="_blank" rel="noopener">Instagram @konsultanhaji</a><br>
+        <a href="https://www.instagram.com/almiratravelofficial/" target="_blank" rel="noopener">Instagram Almira Travel</a><br>
+        <a href="https://www.youtube.com/channel/UCm3q8zWjouBe4nuD-oRw3eQ" target="_blank" rel="noopener">YouTube Almira Travel</a></p>
+      </div>
+    </div>
+    <p class="disc">Situs ini dikelola oleh konsultan Almira Travel. Penyelenggara perjalanan: PT Almira Berkah Abadi, PIHK No. 767 Tahun 2023, PPIU No. U.42 Tahun 2023. Harga, fasilitas, dan estimasi keberangkatan dapat berubah mengikuti kuota dan kebijakan Kementerian Haji &amp; Umroh, serta tidak merupakan jaminan tanggal keberangkatan. © 2026</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <p>Konsultasi haji khusus<br>gratis &amp; tanpa komitmen</p>
+  <a class="btn btn-gold" href="https://s.id/KonsultasiHajiUmroh" target="_blank" rel="noopener">Konsultasi</a>
+</div>
+</body>
+</html>
