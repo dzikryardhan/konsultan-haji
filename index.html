@@ -59,7 +59,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(6,26,48,.94);backdrop-fi
 @media(min-width:960px){.nav ul{display:flex}}
 
 /* hero */
-.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(212,165,58,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(31,111,180,.35),transparent 60%),linear-gradient(160deg,var(--navy-deep),var(--navy) 55%,var(--navy-2));color:#fff;overflow:hidden;padding:56px 0 88px;position:relative}
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(212,165,58,.2),transparent 60%),linear-gradient(100deg,rgba(6,26,48,.97) 0%,rgba(6,26,48,.86) 48%,rgba(6,26,48,.6) 100%),url(assets/hero-aerial.jpg) center/cover;color:#fff;overflow:hidden;padding:56px 0 88px;position:relative}
 .hero::before{content:"";position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 80 80'%3E%3Cpath d='M40 4l9 21 22-9-9 22 21 9-21 9 9 22-22-9-9 21-9-21-22 9 9-22-21-9 21-9-9-22 22 9z' fill='none' stroke='%23F1CF7A' stroke-width='1.1'/%3E%3C/svg%3E");background-size:90px 90px}
 .hero .wrap{position:relative;display:grid;gap:48px;align-items:center}
 @media(min-width:960px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
@@ -73,18 +73,49 @@ header{position:sticky;top:0;z-index:50;background:rgba(6,26,48,.94);backdrop-fi
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:.88rem;color:#AFC0D4}
 .trust span::before{content:"✓";color:var(--gold-hi);font-weight:800;margin-right:8px}
 
-.portrait{position:relative;max-width:420px;margin:0 auto;width:100%}
-.arch{position:relative;border-radius:999px 999px 28px 28px;padding:10px;background:linear-gradient(160deg,var(--gold-hi),var(--gold) 45%,#8F6A12);box-shadow:0 30px 70px rgba(0,0,0,.45)}
-.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:999px 999px 20px 20px;background:#fff}
+.who{display:flex;align-items:center;gap:14px;margin-top:30px;color:#B9C7D8;font-size:.92rem;line-height:1.35}
+.who img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid var(--gold);flex:none}
+.who b{display:block;color:#fff;font-family:var(--display);font-size:1.1rem}
+.logo-badge{display:inline-flex;align-items:center;background:#fff;border-radius:12px;padding:5px 10px}
+.logo-badge img{height:34px;width:auto}
+.portrait{position:relative;max-width:440px;margin:0 auto;width:100%;height:540px}
+.hc{position:absolute;overflow:hidden;border:4px solid var(--gold-hi);box-shadow:0 30px 70px rgba(0,0,0,.5);background:var(--navy)}
+.hc img{width:100%;height:100%;object-fit:cover}
+.hc.one{left:0;top:0;width:66%;height:100%;border-radius:999px 999px 26px 26px}
+.hc.hb{right:0;bottom:0;width:52%;height:34%;border-radius:22px}
+.hc.three{right:6%;top:9%;width:30%;aspect-ratio:1;border-radius:50%}
+@media(max-width:480px){.portrait{height:440px}}
 .chip{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px rgba(0,0,0,.28);font-size:.82rem;line-height:1.3;animation:float 6s ease-in-out infinite}
 .chip b{display:block;font-family:var(--display);font-size:1.35rem;color:var(--navy)}
-.chip.a{left:-14px;bottom:110px}
-.chip.b{right:-10px;top:60px;animation-delay:-3s}
+.chip{z-index:3}
+.chip.a{left:-10px;bottom:70px}
+.chip.b{right:-8px;top:46%;animation-delay:-3s}
 .chip.b b{color:#9A6F0A}
 @keyframes float{50%{transform:translateY(-8px)}}
 @media(max-width:480px){.chip.a{left:-6px}.chip.b{right:-6px}}
-.nameplate{margin-top:22px;text-align:center;color:#C6D3E2;font-size:.92rem}
-.nameplate b{display:block;color:#fff;font-family:var(--display);font-size:1.25rem}
+/* emotional quote */
+.quote{background:linear-gradient(180deg,rgba(6,26,48,.8),rgba(6,26,48,.92)),url(assets/kaaba-door.jpg) center 32%/cover;color:#fff;text-align:center;padding:110px 0}
+.quote .eyebrow{color:var(--gold-hi)}
+.quote .eyebrow::before{display:none}
+.quote h2{color:#fff;max-width:20ch;margin:0 auto;font-size:clamp(2rem,6vw,3.4rem)}
+.quote p.t{color:#D5DFEA;max-width:56ch;margin:22px auto 0;font-size:1.1rem}
+.quote p.v{color:var(--gold-hi);font-family:var(--display);margin-top:20px;font-size:1rem}
+.quote .cta{justify-content:center}
+
+/* jamaah photos */
+.ph{position:relative;overflow:hidden;border-radius:24px;box-shadow:0 20px 50px rgba(10,37,64,.2)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 18px;background:linear-gradient(0deg,rgba(6,26,48,.9),transparent);color:#fff;font-weight:700;font-size:.95rem}
+.pair{display:grid;gap:18px;margin-top:38px}
+@media(min-width:760px){.pair{grid-template-columns:1fr 1fr}}
+.pair .ph{aspect-ratio:4/5}
+.gal{display:grid;gap:14px;margin-top:38px;grid-auto-rows:250px}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}.gal .w{grid-column:span 2}.gal .tall{grid-row:span 2}}
+.mid{text-align:center}
+.mid .lead{margin-inline:auto}
+.mid .eyebrow::before{display:none}
+.mid .cta{justify-content:center}
 
 /* marquee */
 .marquee{background:var(--gold);color:#2B1D00;overflow:hidden;white-space:nowrap;padding:13px 0;font-weight:800;font-size:.9rem;letter-spacing:.03em}
@@ -206,7 +237,7 @@ details p{color:var(--muted);padding:0 0 20px;font-size:.96rem}
 .chips span{background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:600}
 
 /* final */
-.final{background:radial-gradient(500px 300px at 90% 0,rgba(212,165,58,.3),transparent 60%),linear-gradient(135deg,var(--navy-deep),var(--navy-2));color:#fff;text-align:center;border-radius:34px;padding:68px 24px;position:relative;overflow:hidden}
+.final{background:radial-gradient(500px 300px at 90% 0,rgba(212,165,58,.3),transparent 60%),linear-gradient(135deg,rgba(6,26,48,.93),rgba(18,54,92,.82)),url(assets/nabawi.jpg) center/cover;color:#fff;text-align:center;border-radius:34px;padding:68px 24px;position:relative;overflow:hidden}
 .final h2{color:#fff;max-width:18ch;margin:0 auto}
 .final p{color:#C6D3E2;margin:16px auto 30px;max-width:50ch}
 .final p.num{margin:18px 0 0;font-family:var(--display);font-size:1.4rem;color:var(--gold-hi);font-weight:800;letter-spacing:.02em}
@@ -229,8 +260,8 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
 <header>
   <div class="wrap nav">
     <a class="brand" href="#atas" aria-label="Dzikry, Konsultan Haji Khusus">
-      <img src="assets/dzikry.jpg" alt="Dzikry Ardhan Afdhaluddin" width="40" height="40">
-      <span>Dzikry<small>Konsultan Almira Travel</small></span>
+      <span class="logo-badge"><img src="assets/logo-almira.png" alt="Almira Travel"></span>
+      <span>Dzikry<small>Konsultan Haji Khusus</small></span>
     </a>
     <ul>
       <li><a href="#kenapa">Haji Khusus</a></li>
@@ -256,12 +287,14 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
         <a class="btn btn-ghost" href="#paket">Lihat Paket &amp; Harga</a>
       </div>
       <div class="trust"><span>PIHK No. 767 Tahun 2023</span><span>PPIU No. U.42 Tahun 2023</span><span>Kuota resmi Kemenhaj</span></div>
+      <div class="who"><img src="assets/dzikry.jpg" alt="Dzikry Ardhan Afdhaluddin" width="56" height="56"><span><b>Dzikry Ardhan Afdhaluddin</b>Konsultan Haji &amp; Umroh, Almira Travel</span></div>
     </div>
     <div class="portrait">
-      <div class="arch"><img src="assets/dzikry.jpg" alt="Dzikry Ardhan Afdhaluddin, Konsultan Haji dan Umroh Almira Travel" width="700" height="695"></div>
+      <div class="hc one"><img src="assets/kaaba-tower.jpg" alt="Jamaah thawaf mengelilingi Ka'bah dengan menara jam Makkah di belakangnya" width="900" height="1200"></div>
+      <div class="hc hb"><img src="assets/nabawi.jpg" alt="Masjid Nabawi dan kubah hijau di Madinah" width="1400" height="1114"></div>
+      <div class="hc three"><img src="assets/kaaba-door.jpg" alt="Pintu emas Ka'bah" width="800" height="1422"></div>
       <div class="chip a"><b>2038</b>program haji khusus<br>Almira Travel</div>
       <div class="chip b"><b>190.536</b>pendaftar haji khusus<br>per 17 Nov 2026</div>
-      <p class="nameplate"><b>Dzikry Ardhan Afdhaluddin</b>Konsultan Haji &amp; Umroh, Almira Travel</p>
     </div>
   </div>
 </div>
@@ -269,6 +302,16 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
 <div class="marquee" aria-hidden="true"><div>
   <span>Kuota resmi Kemenhaj</span><span>PIHK No. 767 Tahun 2023</span><span>Cicilan syariah tersedia</span><span>Pembimbing profesional</span><span>Tenda AC di Arafah &amp; Mina</span><span>Lebih cepat dan nyaman</span><span>Konsultasi gratis</span>
 </div></div>
+
+<section class="quote" id="bayangkan">
+  <div class="wrap">
+    <span class="eyebrow">Bayangkan</span>
+    <h2>Suatu hari, Anda berdiri di hadapan Ka'bah bersama orang yang Anda sayangi.</h2>
+    <p class="t">Doa yang selama ini hanya dilirihkan di rumah, akhirnya Anda panjatkan langsung di Tanah Suci. Haji tidak menunggu waktu yang sempurna. Ia dimulai dari satu keputusan: mengamankan porsi hari ini.</p>
+    <p class="v">Allah mewajibkan haji bagi yang mampu (QS. Ali Imran: 97)</p>
+    <div class="cta"><a class="btn btn-wa" href="https://wa.me/6281190029702?text=Assalamualaikum%20Pak%20Dzikry%2C%20saya%20ingin%20mulai%20merencanakan%20haji%20khusus." target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Mulai Rencanakan Haji Saya</a></div>
+  </div>
+</section>
 
 <section id="kenapa">
   <div class="wrap">
@@ -283,6 +326,19 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
       <div class="card"><div class="ico" aria-hidden="true">📄</div><h3>Biaya lebih terencana</h3><p>Mengamankan porsi lebih awal membantu Anda menyiapkan dana dengan lebih terukur.</p></div>
       <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>Resmi dan terdaftar</h3><p>Diselenggarakan PIHK berizin dengan kuota resmi, bukan jalur non-kuota yang tidak pasti.</p></div>
     </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-block:1px solid var(--line)" id="jamaah">
+  <div class="wrap mid">
+    <span class="eyebrow">Mereka sudah berangkat</span>
+    <h2>Giliran Anda kapan?</h2>
+    <p class="lead">Jamaah musim haji 2026 mengabadikan momen terbaik dalam hidup mereka. Setelah ini, giliran Anda dan keluarga.</p>
+    <div class="pair">
+      <figure class="ph" style="margin:0"><img src="assets/thawaf-group.jpg" alt="Rombongan jamaah berfoto bersama di depan Ka'bah pada malam hari" loading="lazy" width="1000" height="1333"><figcaption>Berfoto di depan Ka'bah, Makkah</figcaption></figure>
+      <figure class="ph" style="margin:0"><img src="assets/haji2026-group.jpg" alt="Rombongan jamaah berkain ihram putih berfoto bersama, musim haji 2026" loading="lazy" width="1000" height="1251"><figcaption>Rombongan jamaah, musim haji 2026</figcaption></figure>
+    </div>
+    <div class="cta"><a class="btn btn-wa" href="https://wa.me/6281190029702?text=Assalamualaikum%20Pak%20Dzikry%2C%20saya%20ingin%20ikut%20berangkat%20haji%20khusus." target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Saya Ingin Berangkat Berikutnya</a></div>
   </div>
 </section>
 
@@ -392,6 +448,21 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
 </section>
 <dialog id="lb" aria-label="Flyer diperbesar"><button class="x" type="button" aria-label="Tutup">×</button><img id="lbImg" alt=""></dialog>
 
+<section id="tempat" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap mid">
+    <span class="eyebrow">Tanah Suci</span>
+    <h2>Doa terbaik, di tempat terbaik.</h2>
+    <p class="lead">Dari Padang Arafah sampai Raudhah, tempat-tempat yang selama ini hanya Anda lihat di layar, menunggu untuk Anda datangi.</p>
+    <div class="gal">
+      <figure class="ph w" style="margin:0"><img src="assets/arafah.jpg" alt="Jamaah memadati Jabal Rahmah di Arafah" loading="lazy" width="1400" height="934"><figcaption>Arafah, puncak ibadah haji</figcaption></figure>
+      <figure class="ph tall" style="margin:0"><img src="assets/kaaba-tower.jpg" alt="Thawaf di bawah menara jam Makkah" loading="lazy" width="900" height="1200"><figcaption>Thawaf mengelilingi Ka'bah</figcaption></figure>
+      <figure class="ph" style="margin:0"><img src="assets/nabawi.jpg" alt="Masjid Nabawi di Madinah" loading="lazy" width="1400" height="1114"><figcaption>Masjid Nabawi, Madinah</figcaption></figure>
+      <figure class="ph" style="margin:0"><img src="assets/hero-aerial.jpg" alt="Masjidil Haram dilihat dari atas pada malam hari" loading="lazy" width="1400" height="1050"><figcaption>Masjidil Haram di malam hari</figcaption></figure>
+    </div>
+    <div class="cta"><a class="btn btn-wa" href="https://wa.me/6281190029702?text=Assalamualaikum%20Pak%20Dzikry%2C%20saya%20ingin%20daftar%20haji%20khusus." target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Amankan Porsi Saya</a></div>
+  </div>
+</section>
+
 <section id="alur">
   <div class="wrap">
     <span class="eyebrow">Alur daftar</span>
@@ -408,8 +479,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
 </section>
 
 <section style="background:#fff;border-block:1px solid var(--line)" id="konsultan">
-  <div class="wrap about">
-    <img src="assets/dzikry.jpg" alt="Dzikry Ardhan Afdhaluddin tersenyum mengenakan jas hitam dan dasi merah" loading="lazy" width="700" height="695">
+  <div class="wrap about" style="grid-template-columns:1fr;max-width:820px">
     <div>
       <span class="eyebrow">Konsultan Anda</span>
       <h2>Halo, saya Dzikry.</h2>
@@ -439,6 +509,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
       <p class="small">Anda juga dapat memverifikasi izin langsung ke Kementerian Haji &amp; Umroh.</p>
     </div>
     <div class="lic">
+      <span class="logo-badge" style="margin-bottom:16px;position:relative"><img src="assets/logo-almira.png" alt="Almira Travel"></span>
       <h3>Izin resmi Almira Travel</h3>
       <dl>
         <div><dt>PIHK (Haji Khusus)</dt><dd>No. 767 Tahun 2023</dd></div>
@@ -488,6 +559,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-t
   <div class="wrap">
     <div class="cols">
       <div>
+        <span class="logo-badge" style="margin-bottom:14px"><img src="assets/logo-almira.png" alt="Almira Travel"></span>
         <h4>Dzikry Ardhan Afdhaluddin</h4>
         <p>Konsultan Haji Khusus &amp; Umroh di Almira Travel.</p>
         <p style="margin-top:10px"><a href="https://wa.me/6281190029702" target="_blank" rel="noopener">WhatsApp 0811-9002-9702</a></p>
